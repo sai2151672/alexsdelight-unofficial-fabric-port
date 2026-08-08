@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "alexsdelight",
+  "version": "${version}",
+  "name": "Alex's Delight",
+  "description": "Fabric port of Alex's Delight (1.20.1). Adds compatibility between Alex's Mobs and Farmer's Delight.",
+  "authors": [
+    "NCP Bails",
+    "Fabric port"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/alexs-delight",
+    "sources": "https://github.com/Baisylia/Alexs-Delight-1.19.2"
+  },
+  "license": "MIT",
+  "icon": "assets/alexsdelight/textures/logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ncpbails.alexsdelight.AlexsDelight"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "farmersdelight": "*",
+    "alexsmobs": "*"
+  }
+}
