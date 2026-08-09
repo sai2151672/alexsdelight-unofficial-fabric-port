@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 package com.ncpbails.alexsdelight.item;
 
 import com.ncpbails.alexsdelight.AlexsDelight;

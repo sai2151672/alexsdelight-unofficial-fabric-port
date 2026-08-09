@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 package com.ncpbails.alexsdelight.loot;
 
 import com.ncpbails.alexsdelight.item.ModItems;

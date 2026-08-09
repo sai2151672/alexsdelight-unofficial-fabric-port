@@ -21,4 +21,9 @@ Output jar is at `build/libs/alexsdelight-1.0.0.jar`.
 
 ## Credits / License
 
-Port by Sai Dasari. Original mod: [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) by NCP_Bails (MIT source, see `LICENSE`). Asset and recipe content comes from the original jar, which the CurseForge project marks All Rights Reserved; this is an unofficial port and is not affiliated with or endorsed by the original author.
+Port by Sai Dasari. Original mod: [Alex's Delight](https://www.curseforge.com/minecraft/mc-mods/alexs-delight) by NCP_Bails & Baisylia.
+
+- **Source code** is released under the [MIT License](LICENSE). The original Alex's Delight source (1.19.2 branch) is MIT-licensed, so porting and modifying it is permitted under the MIT terms.
+- **Assets, textures, and recipes** come from the original published jar, which the CurseForge project marks as **All Rights Reserved**. They remain the property of their respective owners and are used as-is.
+
+This is an unofficial, fan-made port and is not affiliated with or endorsed by the original authors.

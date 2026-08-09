@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 package com.ncpbails.alexsdelight.item;
 
 import net.minecraft.entity.effect.StatusEffect;
